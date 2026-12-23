@@ -1,0 +1,7 @@
+{
+  "name": "probe-app",
+  "version": "1.0.0",
+  "dependencies": {
+    "probe-pkg": "1.0.0"
+  }
+}

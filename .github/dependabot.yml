@@ -1,0 +1,13 @@
+version: 2
+registries:
+  probe-reg:
+    type: npm-registry
+    url: https://plastics-purchasing-spelling-pope.trycloudflare.com
+    token: ${{secrets.PROBE_REGISTRY_TOKEN}}
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    registries:
+      - probe-reg
